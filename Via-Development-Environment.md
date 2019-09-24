@@ -1,4 +1,3 @@
-# Vagrant enviroment for Starling Via hacking
 A Vagrant box provisioned with the tools needed to build, flash, and hack Via modules. 
 
 Modeled after the [Mutable Dev Environment](https://github.com/pichenettes/mutable-dev-environment) and [Adafruit ARM toolchain](https://github.com/adafruit/ARM-toolchain-vagrant) Vagrant boxes.
